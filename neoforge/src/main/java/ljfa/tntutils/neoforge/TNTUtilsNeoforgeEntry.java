@@ -24,7 +24,7 @@ public class TNTUtilsNeoforgeEntry {
     public TNTUtilsNeoforgeEntry(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(this::commonSetup);
 
-        modContainer.registerConfig(ModConfig.Type.COMMON, NeoforgeTNTUtilsConfig.commonSpec);
+        modContainer.registerConfig(ModConfig.Type.LOCAL, NeoforgeTNTUtilsConfig.commonSpec);
         if(FMLEnvironment.getDist() == Dist.CLIENT)
             modContainer.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
     }
