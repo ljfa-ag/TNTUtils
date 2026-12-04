@@ -4,7 +4,7 @@ GITHUB_REPO=ljfa-ag/TNTUtils
 GITHUB_TOKEN=$(cat ../../ljfa_github_token)
 PRERELEASE=false
 LATEST=true
-TARGET_BRANCH=mc26.2
+TARGET_BRANCH=mc26.3
 
 if [ "$1" = "-f" ]; then
     FORCE=1
